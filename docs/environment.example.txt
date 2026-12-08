@@ -1,0 +1,28 @@
+=== CloudPulse Environment ===
+Tue Dec  8 02:48:16 PM WIB 2026
+
+=== OS ===
+PRETTY_NAME="Debian GNU/Linux 13 (trixie)"
+VERSION="13 (trixie)"
+
+=== Python ===
+Python 3.13.5
+
+=== Docker ===
+Docker version 26.1.5+dfsg1, build a72d7cd
+Docker Compose version 2.26.1-4
+
+=== Containers ===
+NAME                    IMAGE                     COMMAND                  SERVICE      CREATED        STATUS          PORTS
+cloudpulse-agent        cloudpulse-agent          "python monitor.py"      agent        28 hours ago   Up 37 minutes   0.0.0.0:8000->8000/tcp, :::8000->8000/tcp
+cloudpulse-grafana      grafana/grafana:11.3.0    "/run.sh"                grafana      28 hours ago   Up 37 minutes   0.0.0.0:3000->3000/tcp, :::3000->3000/tcp
+cloudpulse-prometheus   prom/prometheus:v2.55.1   "/bin/prometheus --c…"   prometheus   28 hours ago   Up 37 minutes   0.0.0.0:9090->9090/tcp, :::9090->9090/tcp
+
+=== Network ===
+lo               UNKNOWN        127.0.0.1/8 ::1/128 
+enp0s3           UP             <VM-IP>/32 fe80::cb8d:629b:6020:652f/64 
+br-52af5068e9e3  UP             <VM-IP>/16 fe80::42:adff:fe5e:8c12/64 
+docker0          DOWN           <VM-IP>/16 
+veth0282a21@if5  UP             fe80::88f4:eff:fe4e:444d/64 
+veth32379d5@if7  UP             fe80::50ce:56ff:fea4:1542/64 
+vethef89a40@if9  UP             fe80::38e2:6bff:fe81:eb96/64 
